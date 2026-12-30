@@ -1,0 +1,4 @@
+model,corpus,lang,n,max_tokens,truncated
+LaBSE,novel,ko,300,41,0
+LaBSE,novel,en,300,42,0
+LaBSE,novel,ru,300,52,0

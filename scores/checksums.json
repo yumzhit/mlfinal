@@ -1,0 +1,21 @@
+{
+  "kor_E5-base.csv": "51def55acca59320addcaa855da6a5aaf698479bde339663a3bddaab55e6daf1",
+  "kor_E5-base.npz": "12f9c39ada82eb846af26d42b0fc8f8b5531b332ac649291bd4823b8ccd7815c",
+  "kor_LaBSE.csv": "dbb3f8abb860b093f1c07306c8f585edc426ab3d37642df89c09c38bb413f91a",
+  "kor_LaBSE.npz": "a6dedae25a4a147913e887493ec75f86c4a4fbfb56be094bf0d8591d26c8ff4b",
+  "kor_MiniLM.csv": "4ecf40f327a3194ecfaeffda7633a32973de04f8782affaeb2edfa16096bef59",
+  "kor_MiniLM.npz": "fbaa3a5dcc9f3c37070b5caca1cf6991c6f1ff8e06f071200533e4a9e0ff60b2",
+  "novel_E5-base.csv": "1a39600a56463e4976d55b44fb791334db07236b70ca86ac06491aa3270256e1",
+  "novel_E5-base.npz": "d7af35fe117d19836ab7cc5df71f79a69bfcabc01ee682282ee33f86d0104e9d",
+  "novel_LaBSE.csv": "b586811ed6701ae32ea0df4ef5778f45473f8e1677540e9c51acf31433b244dc",
+  "novel_LaBSE.npz": "641598cb741f0a01307032ae7ee28f5a2f3623515d04d8482a536cfcb5049d08",
+  "novel_MiniLM.csv": "7a31d9b252e0ba44d6edac2e38ff808ea95a4bf1805d6bd607a1f077f8a7c712",
+  "novel_MiniLM.npz": "6909b67f9ce99846534a1cbe3fe40e8e5d1760f507230231dac0f1b2d5311ed5",
+  "run.json": "0ee62cf3f22917bff9385f7ddce2826bfa05157782c99b05845cefc2925d958c",
+  "rus_E5-base.csv": "7a748c6d7bb6e85ba44946d29828807979959797ddff4d262417efa4c1361b74",
+  "rus_E5-base.npz": "229a6ec6146e177464c4862f78ab39bbd373d481da348eefbd014748e4e2c595",
+  "rus_LaBSE.csv": "37e3ba06f79bbd916a761fc383de0c3bd786cf86d1598bc2a42a2c2c13971f50",
+  "rus_LaBSE.npz": "a4d7cb10806d4a0b7a7b46df0af0b874bcb2c422a96fbd848cc7340b6256e53c",
+  "rus_MiniLM.csv": "8f327dbf25e158cae8f955fd5cc116947f58069f5cc10217b4cbcbd498cbf2b4",
+  "rus_MiniLM.npz": "60cb2b9bbb658b5109ea00531a5978da86d6a031794ae319b893fb4a869d6a23"
+}

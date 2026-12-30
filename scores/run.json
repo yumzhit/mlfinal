@@ -1,0 +1,26 @@
+{
+  "python": "3.12.16",
+  "torch": "2.8.0+cpu",
+  "transformers": "4.57.3",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "device": "cpu",
+  "batch_size": 48,
+  "seed": 42,
+  "limit": 128,
+  "models": {
+    "LaBSE": [
+      "sentence-transformers/LaBSE",
+      "836121a0533e5664b21c7aacc5d22951f2b8b25b"
+    ],
+    "E5-base": [
+      "intfloat/multilingual-e5-base",
+      "d128750597153bb5987e10b1c3493a34e5a4502a"
+    ],
+    "MiniLM": [
+      "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+      "e8f8c211226b894fcb81acc59f3b34ba3efd5f42"
+    ]
+  },
+  "alignment_sha256": "7b28e8b8da06517843719f080f87545446bb791b6cc10706d5d4e4c06927ee58"
+}

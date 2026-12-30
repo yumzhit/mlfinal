@@ -1,0 +1,4 @@
+model,corpus,lang,n,max_tokens,truncated
+MiniLM,novel,ko,300,47,0
+MiniLM,novel,en,300,47,0
+MiniLM,novel,ru,300,56,0

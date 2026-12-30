@@ -1,0 +1,14 @@
+{
+  "ko": {
+    "file": "veg_kor.txt",
+    "normalized_sha256": "d8f57490fb414bf9c1777e9e25f959518fe23fe308df20927324c90075e8f7bd"
+  },
+  "en": {
+    "file": "veg_eng.txt",
+    "normalized_sha256": "9fa5d9b3b6a0d2482744bee857558fabad70af006f0e01881d93f1c1ff3b18a1"
+  },
+  "ru": {
+    "file": "veg_rus.txt",
+    "normalized_sha256": "c8104bfe0cb1bbc462cefd267e81e3ac96a9a9a8dfd6f267a3945d3a6d1b8ea8"
+  }
+}

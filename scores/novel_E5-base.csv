@@ -1,0 +1,4 @@
+model,corpus,lang,n,max_tokens,truncated
+E5-base,novel,ko,300,50,0
+E5-base,novel,en,300,50,0
+E5-base,novel,ru,300,59,0

@@ -1,0 +1,3 @@
+model,corpus,lang,n,max_tokens,truncated
+MiniLM,kor,ko,1000,58,0
+MiniLM,kor,en,1000,58,0

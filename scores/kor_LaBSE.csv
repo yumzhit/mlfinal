@@ -1,0 +1,3 @@
+model,corpus,lang,n,max_tokens,truncated
+LaBSE,kor,ko,1000,49,0
+LaBSE,kor,en,1000,54,0

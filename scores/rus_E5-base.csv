@@ -1,0 +1,3 @@
+model,corpus,lang,n,max_tokens,truncated
+E5-base,rus,ru,1000,64,0
+E5-base,rus,en,1000,66,0
