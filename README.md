@@ -18,4 +18,4 @@ python -m unittest discover -s tests -v
 
 ## Где тексты
 
-На GitHub опубликована [разметка без текста романа](data/alignment.csv). В локальном архиве оригинал и переводы лежат в `private/raw/` под именами `veg_kor.txt`, `veg_eng.txt` и `veg_rus.txt`. В `private/parallel_300.csv` собраны 300 троек фрагментов. Для [полного запуска с моделями](data/README.md) нужны исходные тексты.
+На GitHub опубликована [разметка без текста романа](data/alignment.csv). В `private/parallel_300.csv` собраны 300 троек фрагментов. Для [полного запуска с моделями](data/README.md) отдельно доступны исходные тексты в папке 
