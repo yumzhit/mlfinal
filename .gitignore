@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+private/
+run_local/
+raw/
+draft_private.csv
+parallel_300.csv
+veg_*.txt
+*.zip
+*.safetensors
+*.pt
